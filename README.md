@@ -404,7 +404,7 @@ y convenciones. Gracias a sus autores.
 | Proyecto | Autor | Uso en miwiki |
 |---|---|---|
 | [markitdown](https://github.com/microsoft/markitdown) | Microsoft | Conversión de PDF, Office, imágenes, audio, HTML, CSV, JSON, XML, ZIP, YouTube y EPUB a markdown en `ingerir` (se instala aparte) |
-| [Claude Code: plugins](https://code.claude.com/docs/en/plugins) y [skills](https://code.claude.com/docs/en/skills) | Anthropic | Formato del plugin, del marketplace y de los `SKILL.md` |
+| [Claude Code: plugins](https://code.claude.com/docs/en/plugins/overview) y [skills](https://code.claude.com/docs/en/skills) | Anthropic | Formato del plugin, del marketplace y de los `SKILL.md` |
 | [Obsidian](https://obsidian.md/) | Obsidian | Visor de la wiki; configuración de enlaces relativos que indica `crear` |
 | [Marp Slides](https://github.com/samuele-cozzi/obsidian-marp-slides) y [Spaced Repetition](https://github.com/st3v3nmw/obsidian-spaced-repetition) | samuele-cozzi, st3v3nmw | Formatos de salida de `producir` (presentaciones y tarjetas) |
 
