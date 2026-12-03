@@ -1,0 +1,14 @@
+{
+  "name": "yimmer-wiki",
+  "description": "Plugins personales de Yimmer",
+  "owner": {
+    "name": "Yimmer Urrea"
+  },
+  "plugins": [
+    {
+      "name": "miwiki",
+      "source": "./plugins/miwiki",
+      "description": "LLM Wiki sobre cualquier tema, con reglas en un solo CLAUDE.md"
+    }
+  ]
+}

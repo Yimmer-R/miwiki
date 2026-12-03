@@ -1,0 +1,9 @@
+{
+  "name": "miwiki",
+  "description": "LLM Wiki (patrón de Karpathy) sobre cualquier tema: crear, ingerir con markitdown, preguntar, revisar, compactar, investigar, producir, capturar, estado y evolucionar.",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Yimmer Urrea"
+  }
+}
